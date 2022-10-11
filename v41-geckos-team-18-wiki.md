@@ -21,12 +21,12 @@
 
 📚 Reference  
 ---
-### Design
+#### 📗 Design Reference
 [Bootstrap](https://getbootstrap.com/)  
 [Design Systems For Figma](https://www.designsystemsforfigma.com/)    
 [MUI for Figma v5.9.0 (Community)](https://www.figma.com/community/file/912837788133317724)  
 
-### Development  
+#### 📘 Development Reference
 [git _ GitHub_ A Gentle Introduction](https://docs.google.com/presentation/d/1lEp4ASkQW0pqOQ4aeiIUMlj1cytp6EhCfdcVFfF4x9Y/edit#slide=id.p1)  
 [git _ GitHub_ Developing In a Team_](https://docs.google.com/presentation/d/1-ksFc80kfT2-n_21CB81Vqw86sQLB5enbip7QXmZqcs/edit#slide=id.p1)  
 [How to Write Good Commit Messages: A Practical Git Guide](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/)   
