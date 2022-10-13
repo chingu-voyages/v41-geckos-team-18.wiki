@@ -17,6 +17,7 @@
 ---
 [Google Drive directory](https://drive.google.com/drive/folders/1jAjQXWw3KuZgIIN9HvbAANnOynDp-_Dr)  
 [Trello](https://trello.com/b/Pu3lssHh/v41-geckos-team-18)
+
 [MVP Presentation](https://www.canva.com/design/DAFOg9GfdZ0/mJOq4tqTLgAjIIizcXJSRA/edit?utm_content=DAFOg9GfdZ0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)  
 
 
