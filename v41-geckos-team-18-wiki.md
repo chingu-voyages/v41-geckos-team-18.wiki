@@ -1,4 +1,4 @@
-🔗[Live Demo](https://movie-app-geckos-18.netlify.app/)
+🔗 [Live Demo](https://movie-app-geckos-18.netlify.app/)
 
 🗓 Meet up  
 ---
