@@ -29,6 +29,7 @@
 [Bootstrap](https://getbootstrap.com/)  
 [Design Systems For Figma](https://www.designsystemsforfigma.com/)    
 [MUI for Figma v5.9.0 (Community)](https://www.figma.com/community/file/912837788133317724)  
+[Material Theme Builder](https://www.figma.com/community/plugin/1034969338659738588/Material-Theme-Builder)  
 
 #### 📘 Development Reference
 [git _ GitHub_ A Gentle Introduction](https://docs.google.com/presentation/d/1lEp4ASkQW0pqOQ4aeiIUMlj1cytp6EhCfdcVFfF4x9Y/edit#slide=id.p1)  
@@ -36,6 +37,8 @@
 [How to Write Good Commit Messages: A Practical Git Guide](https://www.freecodecamp.org/news/writing-good-commit-messages-a-practical-guide/)   
 [MUI: The React component library you always wanted](https://mui.com/)  
 [Showcase - Material UI](https://mui.com/material-ui/discover-more/showcase/)
-
-
+[Material-UI Theme Creator](https://bareynol.github.io/mui-theme-creator/)    
+[https://github.com/Jarrell28/Movie-Mood](https://github.com/Jarrell28/Movie-Mood)  
+[https://www.themoviedb.org/talk/5daf6eb0ae36680011d7e6ee](https://www.themoviedb.org/talk/5daf6eb0ae36680011d7e6ee)  
+[https://mood2movie.com/](https://mood2movie.com/)
 
