@@ -30,6 +30,13 @@
 [Design Systems For Figma](https://www.designsystemsforfigma.com/)    
 [MUI for Figma v5.9.0 (Community)](https://www.figma.com/community/file/912837788133317724)  
 [Material Theme Builder](https://www.figma.com/community/plugin/1034969338659738588/Material-Theme-Builder)  
+[Handoff Components](https://www.figma.com/community/file/886892605736203125)
+[Redlines](https://www.figma.com/community/plugin/781354942292031141)
+[Unsplash](https://www.figma.com/community/plugin/738454987945972471)
+[Autoflow](https://www.figma.com/community/plugin/733902567457592893)
+[Lorem Ipsum](https://www.figma.com/community/plugin/736000994034548392)
+[Material palette](https://www.figma.com/community/plugin/799767414861565467)
+[Design System Organizer](https://www.figma.com/community/plugin/802579985985331070)
 
 #### 📘 Development Reference
 [git _ GitHub_ A Gentle Introduction](https://docs.google.com/presentation/d/1lEp4ASkQW0pqOQ4aeiIUMlj1cytp6EhCfdcVFfF4x9Y/edit#slide=id.p1)  
