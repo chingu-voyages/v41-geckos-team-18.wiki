@@ -12,7 +12,6 @@
  
 ✨ Idea   
 ---
-[Brainstorm FigJam template](https://www.figma.com/file/LKTnr8qnaA5EoeVOgQrCiT/Geckos-18-Playground-%7C-Chingu-Voyage-41?node-id=0%3A1)  
 [Team Project Ideas google template](https://docs.google.com/spreadsheets/d/1x0TX3_jryxgEP0aDMwsrSjfwq0uU4m4JQOwSnaT0qCQ/edit?usp=sharing)  
 
 📝 Document
